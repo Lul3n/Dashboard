@@ -10,8 +10,8 @@ interface ApiResponse<T> {
 export const getAllProducts = async (): Promise<Product[]> => {
   try {
     const res = await api2.get<ApiResponse<Product[]>>("/products");
-    console.log(res.data.payload)
-    return res.data.payload;
+    console.log(res.data)
+    return res.data;
   } catch (error) {
     const err = error as AxiosError;
 
